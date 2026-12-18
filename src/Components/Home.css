@@ -1,0 +1,43 @@
+
+.bakery {
+    width: 100%;
+}
+
+.hero {
+    height: 550px;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/037/247/999/small/ai-generated-sweet-bakery-advertisment-background-with-copy-space-free-photo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+.hero-content {
+    max-width: 600px;
+    color: black;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+}
+
+.hero-content h2 {
+    font-size: 28px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    background-color: #713b3b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
